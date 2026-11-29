@@ -1,0 +1,19 @@
+{
+  "title": "Quantum Software Developer - Performance",
+  "employer": "Xanadu",
+  "location": "Hybrid Toronto, Canada",
+  "primary_url": "https://xanadu.careers.hibob.com/jobs",
+  "verified_utc": "2026-11-29T22:19:00Z",
+  "visible_posted_date": "2026-08-14",
+  "verification_method": "Actual employer careers page linked from xanadu.ai, searched Performance in browser; exact title and full job region read. Old JazzHR URL returns410. No application or employer contact.",
+  "source_capture": "Full rendered job capture retained in the parent project research workspace; not included here. The hash identifies that research capture.",
+  "source_sha256": "eec774f37d0e6b968465d894863597cedd2b12653c317947fd00ac19879b2e0e",
+  "skills": [
+    "Modern C++17/20 and Python",
+    "Benchmark compilation/execution and quantum resources",
+    "Runtime/memory performance",
+    "Software correctness, tests and CI",
+    "Scientific reproducibility"
+  ],
+  "scope": "Bounded local C++ statevector/fusion benchmark and correctness workbench, no hardware or quantum advantage claim. Does not establish role-level professional experience."
+}

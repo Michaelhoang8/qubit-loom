@@ -1,0 +1,2 @@
+# Optional only for evidence inventory, not the application runtime.
+Pillow==13.0.0

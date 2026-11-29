@@ -1,0 +1,167 @@
+@font-face {
+  font-family: Oxanium;
+  src: url('/web/fonts/oxanium.ttf');
+  font-weight: 200 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: Hanken;
+  src: url('/web/fonts/hankengrotesk.ttf');
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  font:
+    16px/1.55 Hanken,
+    sans-serif;
+  color: #e8e5f2;
+  background: #11101a;
+  color-scheme: dark;
+  --line: #494052;
+  --muted: #b4a9c3;
+  --teal: #d8f693;
+}
+h1,
+h2,
+h3,
+header a {
+  font-family: Oxanium, sans-serif;
+}
+button,
+input,
+select,
+dialog {
+  color: #eee7f5 !important;
+  background: #211c2c !important;
+  border-color: #5b4c68 !important;
+}
+section,
+aside,
+header,
+.panel,
+.settings,
+details {
+  background: transparent !important;
+}
+canvas,
+svg {
+  background: #191421 !important;
+}
+.controls,
+.step,
+.bar,
+.metric {
+  background: #211b2c !important;
+}
+p,
+small,
+.note {
+  color: #bdb1cc;
+}
+table {
+  color: #d9cfe4;
+}
+header > a {
+  color: #eee7f5;
+}
+h2 {
+  color: #eee7f5;
+  font-size: 20px;
+}
+button,
+input[type='number'],
+select,
+label,
+.stepper label,
+.circuit-actions button,
+.gate-builder button,
+.exports button {
+  font-family: Hanken, sans-serif;
+  font-size: 14px;
+}
+label,
+.file,
+.model-label,
+.status,
+#status,
+#circuit-count,
+#norm,
+.stepper output,
+#shot-note,
+.count,
+.note,
+.qubit-head span,
+.axis-row,
+.axis-row code,
+summary,
+td,
+th,
+dialog p {
+  color: #c6bbd2;
+  font-size: 13px;
+}
+.outcome,
+.qubit-head {
+  color: #ded5e8;
+  font-size: 14px;
+}
+.gate-builder {
+  background: #211b2c;
+  border-color: #494052;
+}
+.circuit,
+.qubit,
+td,
+th {
+  border-color: #494052;
+}
+.circuit-scroll {
+  background-image: radial-gradient(#41354f 1px, transparent 1px);
+}
+#circuit-svg text {
+  fill: #ded5e8;
+  font-family: Oxanium, sans-serif;
+}
+#circuit-svg line {
+  stroke: #857295;
+}
+#circuit-svg rect {
+  fill: #282032;
+  stroke: #a38cbc;
+}
+#circuit-svg rect.applied {
+  fill: #4b3c5c;
+}
+#circuit-svg circle[r='4'] {
+  fill: #d8f693;
+  stroke: #d8f693;
+}
+#circuit-svg circle[r='14'] {
+  fill: #3a2c4b;
+  stroke: #b1a1f4;
+}
+.bloch-view text {
+  fill: #d8cde4;
+}
+.bar > span {
+  background: #d8f693;
+}
+dialog::backdrop {
+  background: #090611bb;
+}
+dialog summary {
+  font-family: Oxanium, sans-serif;
+  color: #eee7f5;
+}
+@media (max-width: 600px) {
+  .outcome {
+    grid-template-columns: 48px minmax(35px, 1fr) 62px;
+  }
+  .outcome .count {
+    grid-column: 2/-1;
+    font-size: 12px;
+  }
+  .model-label {
+    display: none;
+  }
+}

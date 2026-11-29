@@ -1,0 +1,322 @@
+{
+  "schema": 1,
+  "checked_at": "2026-11-29T23:15:00Z",
+  "benchmark_studies": [
+    {
+      "path": "evidence/runtime/rotation-stack-4.json.gz",
+      "sha256": "c71c7058bbd101433d038efe4bdd493e51d433cc10726290ce2fee0218061b50",
+      "report_sha256": "0af041ce63fbab79f82158f041dcce84ab4cafca3ff08398562786212c701141",
+      "config": {
+        "family": "rotation-stack",
+        "qubits": 4,
+        "layers": 4,
+        "seed": 20261129,
+        "batch": 4,
+        "trials": 9
+      },
+      "kernel_medians_us": {
+        "copy-reference": 2.5,
+        "in-place": 1.2,
+        "fused": 0.4
+      },
+      "fusion_passes": 16,
+      "original_gates": 48
+    },
+    {
+      "path": "evidence/runtime/entangled-4.json.gz",
+      "sha256": "59eb47b11573d74756ad77bface40b8c311076ebb4f964c80cb7e9a509836842",
+      "report_sha256": "02a46218bc08e073e1a506059ba1cfd73391b5958d0b040febf93ebba4c07807",
+      "config": {
+        "family": "entangled",
+        "qubits": 4,
+        "layers": 4,
+        "seed": 20261129,
+        "batch": 4,
+        "trials": 9
+      },
+      "kernel_medians_us": {
+        "copy-reference": 2.825,
+        "in-place": 1.425,
+        "fused": 0.65
+      },
+      "fusion_passes": 28,
+      "original_gates": 60
+    },
+    {
+      "path": "evidence/runtime/inverse-4.json.gz",
+      "sha256": "ae3aa78966e7c42788af6701aabe961f9fdbf262e14adb80405d2c2b1d7aba86",
+      "report_sha256": "02d318749b39e9338565ec828fd5ee4733e6e8a4f1b2a2b2ad69663a00f0392c",
+      "config": {
+        "family": "inverse",
+        "qubits": 4,
+        "layers": 4,
+        "seed": 20261129,
+        "batch": 4,
+        "trials": 9
+      },
+      "kernel_medians_us": {
+        "copy-reference": 5.625,
+        "in-place": 2.8,
+        "fused": 1.3
+      },
+      "fusion_passes": 56,
+      "original_gates": 120
+    },
+    {
+      "path": "evidence/runtime/ghz-4.json.gz",
+      "sha256": "0dfafb6d0135446bfc04ad6b3a8781209dcfc7e95e8006db608fc761a90e77c5",
+      "report_sha256": "cf0c6096b36ea8e478a6b7f4d961d8e2be91b796b65f8630a1c119858444af71",
+      "config": {
+        "family": "ghz",
+        "qubits": 4,
+        "layers": 1,
+        "seed": 20261129,
+        "batch": 4,
+        "trials": 9
+      },
+      "kernel_medians_us": {
+        "copy-reference": 0.175,
+        "in-place": 0.125,
+        "fused": 0.125
+      },
+      "fusion_passes": 4,
+      "original_gates": 4
+    },
+    {
+      "path": "evidence/runtime/rotation-stack-8.json.gz",
+      "sha256": "00122c6a74bc0eb4085bc910e8e1fed62aaa8853b9c66d77fb232b7e65173579",
+      "report_sha256": "a2e85373a5fab6e6858456e76f5fa68d1f68affc602e44c8a9579b4ddf12cf0e",
+      "config": {
+        "family": "rotation-stack",
+        "qubits": 8,
+        "layers": 4,
+        "seed": 20261129,
+        "batch": 4,
+        "trials": 9
+      },
+      "kernel_medians_us": {
+        "copy-reference": 55.05,
+        "in-place": 32.025,
+        "fused": 10.625
+      },
+      "fusion_passes": 32,
+      "original_gates": 96
+    },
+    {
+      "path": "evidence/runtime/entangled-8.json.gz",
+      "sha256": "4fb2c73304b6275a046dccecf9e4019c9cebbcf82561050f0781977a8019541d",
+      "report_sha256": "903f89a2a935c78e7cc7cc1519d56603e85f73b3963b300fac3cab409905103a",
+      "config": {
+        "family": "entangled",
+        "qubits": 8,
+        "layers": 4,
+        "seed": 20261129,
+        "batch": 4,
+        "trials": 9
+      },
+      "kernel_medians_us": {
+        "copy-reference": 71.7,
+        "in-place": 50.725,
+        "fused": 28.95
+      },
+      "fusion_passes": 60,
+      "original_gates": 124
+    },
+    {
+      "path": "evidence/runtime/inverse-8.json.gz",
+      "sha256": "f308057a5028395e8a724fa64b93c5ff93b59a92e9699e37313acb05367b9c29",
+      "report_sha256": "1e7928981948293b034a321e6ff2b2b4b456074f674e13c13f77af64dc6f966f",
+      "config": {
+        "family": "inverse",
+        "qubits": 8,
+        "layers": 4,
+        "seed": 20261129,
+        "batch": 4,
+        "trials": 9
+      },
+      "kernel_medians_us": {
+        "copy-reference": 120.925,
+        "in-place": 86.125,
+        "fused": 45.225
+      },
+      "fusion_passes": 120,
+      "original_gates": 248
+    },
+    {
+      "path": "evidence/runtime/ghz-8.json.gz",
+      "sha256": "b0026998810dc3ff7a39366c4c5424a4e8cdf521b8a4909891b1bcb4b94e7cd9",
+      "report_sha256": "ef210d5b6ef63ae83669bdf88ba9ed7eff6adb832ad8a91046b1e3a5d72d797d",
+      "config": {
+        "family": "ghz",
+        "qubits": 8,
+        "layers": 1,
+        "seed": 20261129,
+        "batch": 4,
+        "trials": 9
+      },
+      "kernel_medians_us": {
+        "copy-reference": 3.5,
+        "in-place": 4.55,
+        "fused": 4.5
+      },
+      "fusion_passes": 8,
+      "original_gates": 8
+    },
+    {
+      "path": "evidence/runtime/rotation-stack-12.json.gz",
+      "sha256": "09cbcc82258cc2bdbb5e2cbfc148daa9f791593951c67d0a9bad29164ff74281",
+      "report_sha256": "3532b6c35d86233d703adcc7daf176b67240fb0a5b0f20cec3462b6465907e8f",
+      "config": {
+        "family": "rotation-stack",
+        "qubits": 12,
+        "layers": 4,
+        "seed": 20261129,
+        "batch": 4,
+        "trials": 9
+      },
+      "kernel_medians_us": {
+        "copy-reference": 2249.625,
+        "in-place": 856.6,
+        "fused": 279.05
+      },
+      "fusion_passes": 48,
+      "original_gates": 144
+    },
+    {
+      "path": "evidence/runtime/entangled-12.json.gz",
+      "sha256": "c9eee15e60606883e7cd5d4d1aa75568569002aea5c7f7da69ef41157d3d926c",
+      "report_sha256": "151b6aa204b233c292ddaa540ac7be6edc773949d6b8d88a4c9676e450fcbb4e",
+      "config": {
+        "family": "entangled",
+        "qubits": 12,
+        "layers": 4,
+        "seed": 20261129,
+        "batch": 4,
+        "trials": 9
+      },
+      "kernel_medians_us": {
+        "copy-reference": 2682.625,
+        "in-place": 1075.7,
+        "fused": 517.975
+      },
+      "fusion_passes": 92,
+      "original_gates": 188
+    },
+    {
+      "path": "evidence/runtime/inverse-12.json.gz",
+      "sha256": "441e59d5d0b27684b2fb1366925927ab953048aebe95aaa0f8f26f8c5b139464",
+      "report_sha256": "249b54f2c03c8d0db32a6160b3c34029298cd25d55b893c39e97025e086231ea",
+      "config": {
+        "family": "inverse",
+        "qubits": 12,
+        "layers": 4,
+        "seed": 20261129,
+        "batch": 4,
+        "trials": 9
+      },
+      "kernel_medians_us": {
+        "copy-reference": 4086,
+        "in-place": 2663.175,
+        "fused": 1134.175
+      },
+      "fusion_passes": 184,
+      "original_gates": 376
+    },
+    {
+      "path": "evidence/runtime/ghz-12.json.gz",
+      "sha256": "a9cc7e80dbcf8b7ddd4edb1fcb06feacb5fb86d55990e5d7dbaae817a6003223",
+      "report_sha256": "a88dac981e3e2e81c691a8772daca409bbc263b3582f4ca46d8d7b8219a59b10",
+      "config": {
+        "family": "ghz",
+        "qubits": 12,
+        "layers": 1,
+        "seed": 20261129,
+        "batch": 4,
+        "trials": 9
+      },
+      "kernel_medians_us": {
+        "copy-reference": 254.275,
+        "in-place": 71.025,
+        "fused": 69.075
+      },
+      "fusion_passes": 12,
+      "original_gates": 12
+    }
+  ],
+  "process_drills": [
+    {
+      "kind": "native_process_kill",
+      "pid": 32892,
+      "row": {
+        "id": "5ec8cd97-c51a-42a7-a35b-069eb05c064b",
+        "config": {
+          "batch": 1,
+          "family": "entangled",
+          "layers": 4,
+          "qubits": 16,
+          "seed": 20261129,
+          "trials": 9
+        },
+        "digest": "28bf64323fde50a49a26667b64db432211f08b9e39b5cac6ef24ca586d747cba",
+        "status": "failed",
+        "created_at": "2026-11-29T23:15:00.288006+00:00",
+        "finished_at": "2026-11-29T23:15:00.302476+00:00",
+        "report": null,
+        "report_sha256": null,
+        "error": "Native execution failed: "
+      },
+      "child_returncode": 1
+    },
+    {
+      "kind": "cancel_active_native",
+      "pid": 37728,
+      "row": {
+        "id": "0dca7994-b2d2-46a3-8917-0548550e3ae6",
+        "config": {
+          "batch": 1,
+          "family": "entangled",
+          "layers": 4,
+          "qubits": 16,
+          "seed": 20261129,
+          "trials": 9
+        },
+        "digest": "28bf64323fde50a49a26667b64db432211f08b9e39b5cac6ef24ca586d747cba",
+        "status": "cancelled",
+        "created_at": "2026-11-29T23:15:00.318226+00:00",
+        "finished_at": "2026-11-29T23:15:00.326127+00:00",
+        "report": null,
+        "report_sha256": null,
+        "error": "Cancelled by the local reviewer; no benchmark result published."
+      },
+      "child_returncode": 1
+    },
+    {
+      "kind": "service_process_kill_and_restart",
+      "service_pid": 3492,
+      "bounded_native_pid": 16780,
+      "before_restart": "running",
+      "row": {
+        "id": "24c2f612-097f-4a13-b3eb-204d3cec7eb4",
+        "config": {
+          "batch": 1,
+          "family": "entangled",
+          "layers": 4,
+          "qubits": 16,
+          "seed": 20261129,
+          "trials": 9
+        },
+        "digest": "28bf64323fde50a49a26667b64db432211f08b9e39b5cac6ef24ca586d747cba",
+        "status": "interrupted",
+        "created_at": "2026-11-29T23:15:00.433269+00:00",
+        "finished_at": "2026-11-29T23:15:00.449699+00:00",
+        "report": null,
+        "report_sha256": null,
+        "error": "Service stopped before a result was committed."
+      },
+      "new_study_status": "complete",
+      "stderr": "",
+      "scope": "The native child is resource-bounded and may finish after an abrupt parent kill; its uncommitted result is never recovered or published. Graceful cancellation kills and reaps the owned child."
+    }
+  ],
+  "scope": "Authored circuits and local CPU timings on a shared workstation. These are actual executions, not quantum hardware measurements."
+}

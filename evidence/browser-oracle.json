@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "study_id": "0194c960-30cb-4c93-baad-332c6f54b1d5",
+  "file": "evidence/browser-study.json",
+  "file_sha256": "237dffea0a8f0db935a9116c63eb533bfb8108309bf1d01c036761cdb0c9499c",
+  "complex_amplitudes_compared": 256,
+  "maximum_absolute_amplitude_error": 1.2118257228641695e-16,
+  "timing_samples_checked": 27,
+  "csv_rows_checked": 256,
+  "scope": "Unchanged independent JS state arithmetic plus direct statistics/CSV reconciliation. No native timing samples invented or normalized."
+}

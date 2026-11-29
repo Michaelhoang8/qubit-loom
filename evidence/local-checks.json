@@ -1,0 +1,51 @@
+{
+  "checked_at_utc": "2026-11-29T23:16:42Z",
+  "checks": [
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "output": "test_absolute_deadline_rejects_incomplete_body (test_native_service.HTTPTests.test_absolute_deadline_rejects_incomplete_body) ... ok\ntest_actual_http_execution_and_download (test_native_service.HTTPTests.test_actual_http_execution_and_download) ... ok\ntest_head_and_csp (test_native_service.HTTPTests.test_head_and_csp) ... ok\ntest_loopback_host_required (test_native_service.HTTPTests.test_loopback_host_required) ... ok\ntest_malformed_duplicate_and_bounded_input (test_native_service.HTTPTests.test_malformed_duplicate_and_bounded_input) ... ok\ntest_origin_and_client_marker (test_native_service.HTTPTests.test_origin_and_client_marker) ... ok\ntest_static_allowlist_blocks_private_files_and_traversal (test_native_service.HTTPTests.test_static_allowlist_blocks_private_files_and_traversal) ... ok\ntest_bool_and_unknown_fields_rejected (test_native_service.ModelTests.test_bool_and_unknown_fields_rejected) ... ok\ntest_ghz_layer_contract (test_native_service.ModelTests.test_ghz_layer_contract) ... ok\ntest_inverse_is_reverse_adjoint (test_native_service.ModelTests.test_inverse_is_reverse_adjoint) ... ok\ntest_work_budget_rejected_before_native (test_native_service.ModelTests.test_work_budget_rejected_before_native) ... ok\ntest_cancel_fences_late_worker_result (test_native_service.ServiceTests.test_cancel_fences_late_worker_result) ... ok\ntest_complete_and_exact_retry (test_native_service.ServiceTests.test_complete_and_exact_retry) ... ok\ntest_database_owner_excludes_second_service (test_native_service.ServiceTests.test_database_owner_excludes_second_service) ... ok\ntest_native_failure_has_no_partial_report (test_native_service.ServiceTests.test_native_failure_has_no_partial_report) ... ok\ntest_report_digest_verification_detects_tampering (test_native_service.ServiceTests.test_report_digest_verification_detects_tampering) ... ok\ntest_shutdown_marks_unpublished_result_interrupted (test_native_service.ServiceTests.test_shutdown_marks_unpublished_result_interrupted) ... ok\ntest_source_fence_refuses_new_execution (test_native_service.ServiceTests.test_source_fence_refuses_new_execution) ... ok\ntest_terminal_rows_and_history_are_immutable (test_native_service.ServiceTests.test_terminal_rows_and_history_are_immutable) ... ok\ntest_worker_owns_validated_config_snapshot (test_native_service.ServiceTests.test_worker_owns_validated_config_snapshot) ... ok\ntest_only_app_assets_are_exposed_and_head_has_no_body (test_server.StaticServerTests.test_only_app_assets_are_exposed_and_head_has_no_body) ... 127.0.0.1 - - [29/Nov/2026 17:16:42] \"GET / HTTP/1.1\" 200 -\n127.0.0.1 - - [29/Nov/2026 17:16:42] \"GET /worker.js HTTP/1.1\" 200 -\n127.0.0.1 - - [29/Nov/2026 17:16:42] \"GET /core.js HTTP/1.1\" 200 -\n127.0.0.1 - - [29/Nov/2026 17:16:42] \"GET /.git/config HTTP/1.1\" 404 -\n127.0.0.1 - - [29/Nov/2026 17:16:42] \"GET /../run.py HTTP/1.1\" 404 -\n127.0.0.1 - - [29/Nov/2026 17:16:42] \"HEAD / HTTP/1.1\" 200 -\n127.0.0.1 - - [29/Nov/2026 17:16:42] \"GET / HTTP/1.1\" 400 -\nok\n\n----------------------------------------------------------------------\nRan 21 tests in 1.721s\n\nOK\n"
+    },
+    {
+      "command": [
+        "node",
+        "--test"
+      ],
+      "exit_code": 0,
+      "output": "\u2714 computational basis and little-endian qubit indexing are explicit (2.3662ms)\n\u2714 Hadamard interference cancels amplitudes instead of adding probabilities (0.4552ms)\n\u2714 Bell and GHZ states have the expected support and mixed single-qubit marginals (1.1252ms)\n\u2714 complex phases produce correct Pauli-Y and Bloch coordinates (0.2593ms)\n\u2714 single-qubit rotations match analytic amplitudes and interference probabilities (0.8033ms)\n\u2714 unitary gate inverse identities preserve arbitrary complex amplitudes (0.3043ms)\n\u2714 controlled gates and swap match a dense basis-column oracle on arbitrary states (3.1525ms)\n\u2714 coherent state transfer restores an arbitrary prepared state on the third qubit (1.6485ms)\n\u2714 reduced density matrices agree with an explicit partial trace (0.3143ms)\n\u2714 seeded sampling is reproducible, conserves shots, and respects zero-mass bins (2.7431ms)\n\u2714 100-gate circuits preserve norm and produce independent snapshots (2.6846ms)\n\u2714 CSV and OpenQASM exports preserve basis ordering, angles, and control order (0.3055ms)\n\u2714 invalid circuit schemas, qubit indices, angles, and shot settings fail explicitly (0.3462ms)\n\u2139 tests 13\n\u2139 suites 0\n\u2139 pass 13\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 94.42\n"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "web/app.js"
+      ],
+      "exit_code": 0,
+      "output": ""
+    }
+  ],
+  "native_build": {
+    "schema": 1,
+    "compiler": "clang version 23.1.6 (https://github.com/llvm/llvm-project.git 5b10d2d74929eae78912771222c9855af97496f4)\nTarget: x86_64-w64-windows-gnu\nThread model: posix\nInstalledDir: C:/Projects/The Great Wall/outputs/job-targeted-projects/asset-streaming-runtime/.runtime/llvm-mingw-20261117-ucrt-x86_64/bin\nConfiguration file: C:/Projects/The Great Wall/outputs/job-targeted-projects/asset-streaming-runtime/.runtime/llvm-mingw-20261117-ucrt-x86_64/bin/x86_64-w64-windows-gnu.cfg",
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-ffp-contract=off",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-static"
+    ],
+    "platform": "Windows-11-10.0.26200-SP0",
+    "source_sha256": "e447dc01a5654eb19b256389b89107ac29cbda73e0f0e069531e127ab22767b5",
+    "binary_sha256": "178590b2919c928a67f5dc364f1474a4a83726cc2819dd942ed2f531d1f5eede"
+  }
+}

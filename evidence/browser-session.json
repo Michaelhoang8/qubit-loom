@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "reviewed_at_utc": "2026-11-29T23:17:59.323173+00:00",
+  "method": "Root operated the actual local application through CUA. Original screenshots and native browser downloads retained. Final main screenshots/exports refreshed after clang-format/rebuild; legacy arithmetic remained unchanged.",
+  "final_studies": [
+    {
+      "id": "0194c960-30cb-4c93-baad-332c6f54b1d5",
+      "config": {
+        "batch": 8,
+        "family": "entangled",
+        "layers": 4,
+        "qubits": 8,
+        "seed": 20261129,
+        "trials": 9
+      },
+      "report_sha256": "70617e6281631553e9a5c8ae82d19e460dfc91364a2c4ed5e7b06bdbb2a99c1c"
+    },
+    {
+      "id": "f28e9bf7-5d99-4f9c-9f53-51fc2b22d4a9",
+      "config": {
+        "batch": 1,
+        "family": "ghz",
+        "layers": 1,
+        "qubits": 16,
+        "seed": 20261129,
+        "trials": 9
+      },
+      "report_sha256": "7befb300d4460e8a21a4603325857d25901e2332913035d8e0c8777a0bfa21ff"
+    }
+  ],
+  "observed": [
+    "Configured and ran an 8-qubit, 124-gate entangled workload through all three native kernels.",
+    "Selected highest-probability basis 235; exact selector 255 and ArrowLeft moved selection to 254.",
+    "Inspected fusion spans, source/build identity and numerical agreement.",
+    "Downloaded native study JSON and 256-row amplitude CSV; independent JS/state/statistical reconciliation passes.",
+    "Ran 16-qubit GHZ: 65,536 exact amplitudes, two nonzero 50-percent probabilities. Native download independently reconciles.",
+    "Reopened prior completed studies through persistent history; preserved earlier runs.",
+    "Checked 390x844 mobile viewport: document 375px, no page overflow, Oxanium/Hanken loaded; axis labels stay within canvas.",
+    "Preserved legacy Bell and complex-phase simulations both complete; complex phase has y=1 and purity 1.",
+    "Corrected legacy panel/text contrast, plotting-cutoff explanation and proportional timing SVG scale after runtime inspection."
+  ],
+  "console_errors_final_main": [],
+  "console_errors_legacy": [],
+  "source_build": {
+    "binary_sha256": "178590b2919c928a67f5dc364f1474a4a83726cc2819dd942ed2f531d1f5eede",
+    "compiler": "clang version 23.1.6 (https://github.com/llvm/llvm-project.git 5b10d2d74929eae78912771222c9855af97496f4)\nTarget: x86_64-w64-windows-gnu\nThread model: posix\nInstalledDir: C:/Projects/The Great Wall/outputs/job-targeted-projects/asset-streaming-runtime/.runtime/llvm-mingw-20261117-ucrt-x86_64/bin\nConfiguration file: C:/Projects/The Great Wall/outputs/job-targeted-projects/asset-streaming-runtime/.runtime/llvm-mingw-20261117-ucrt-x86_64/bin/x86_64-w64-windows-gnu.cfg",
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-ffp-contract=off",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-static"
+    ],
+    "platform": "Windows-11-10.0.26200-SP0",
+    "schema": 1,
+    "source_sha256": "e447dc01a5654eb19b256389b89107ac29cbda73e0f0e069531e127ab22767b5"
+  },
+  "scope": "Authored ideal quantum circuits, local CPU simulation and measured timings. No quantum hardware data or production performance assertion."
+}

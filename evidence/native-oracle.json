@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "checked_at": "2026-11-29T23:14:58.544Z",
+  "cases": 339,
+  "complex_amplitudes_compared": 85140,
+  "maximum_absolute_amplitude_error": 1.3636035462988686e-15,
+  "invalid_inputs_rejected": 11,
+  "oracle": "Unchanged core.js, Float64Array complex arithmetic; native kernels use std::complex<double>.",
+  "native_sha256": "178590b2919c928a67f5dc364f1474a4a83726cc2819dd942ed2f531d1f5eede",
+  "oracle_sha256": "0871dcbabb7a943c69bc8ca8db162802bf498929da7fedb1670313cdb691f0ed",
+  "scope": "Authored deterministic circuits; no hardware measurements. Native in-place/fused states are checked against native reference internally before timing; reference is reconciled independently here."
+}

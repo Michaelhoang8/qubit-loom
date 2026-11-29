@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Qubit Loom — CPU studies</title>
+    <link rel="stylesheet" href="/web/style.css" />
+    <script type="module" src="/web/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#study">Skip to study</a>
+    <header>
+      <a class="brand" href="/">QUBIT LOOM<span>CPU STATEVECTOR STUDIES</span></a>
+      <nav aria-label="Workspace">
+        <a href="/legacy/">Circuit laboratory</a><button id="history-open">Study history</button
+        ><button class="primary" id="new-open">New study</button>
+      </nav>
+    </header>
+    <div id="notice" role="status" hidden></div>
+    <main id="study" tabindex="-1">
+      <div class="empty">
+        <h1>Prepare a study</h1>
+        <p>Compare copy-based, in-place and fused execution of the same unitary circuit.</p>
+        <button class="primary" id="empty-start">Configure workload</button>
+      </div>
+    </main>
+    <footer>
+      <span>Local CPU simulation · Authored circuit workloads</span
+      ><button id="method-open">Timing & correctness</button
+      ><span id="build-label">Checking native build</span>
+    </footer>
+    <dialog id="options">
+      <form id="study-form">
+        <div class="dialog-head">
+          <h2>New study</h2>
+          <button type="button" data-close="options" aria-label="Close study settings">×</button>
+        </div>
+        <p>All three kernels run the same circuit. Choose a bounded workload.</p>
+        <label
+          >Workload<select id="family">
+            <option value="rotation-stack">Rotation stacks</option>
+            <option value="entangled" selected>Entangled layers</option>
+            <option value="inverse">Circuit and its inverse</option>
+            <option value="ghz">GHZ preparation</option>
+          </select></label
+        >
+        <div class="form-grid">
+          <label
+            >Qubits<input id="qubits" type="number" value="8" min="2" max="16" required /></label
+          ><label
+            >Layers<input id="layers" type="number" value="4" min="1" max="8" required /></label
+          ><label
+            >Seed<input
+              id="seed"
+              type="number"
+              value="20261129"
+              min="1"
+              max="4294967295"
+              required /></label
+          ><label
+            >Executions per trial<input
+              id="batch"
+              type="number"
+              value="8"
+              min="1"
+              max="256"
+              required /></label
+          ><label
+            >Trials per kernel<input id="trials" type="number" value="9" min="5" max="31" required
+          /></label>
+        </div>
+        <p class="quiet">
+          2–16 qubits · up to 512 gates · 150 million state-entry × gate × repetition units. CPU
+          timing varies with other work on this computer.
+        </p>
+        <p id="form-error" role="alert"></p>
+        <button class="primary" type="submit" id="run">Run study</button>
+      </form>
+    </dialog>
+    <dialog id="history">
+      <div class="dialog-head">
+        <h2>Study history</h2>
+        <button data-close="history" aria-label="Close study history">×</button>
+      </div>
+      <p>Immutable results in this local workspace.</p>
+      <div id="history-list"></div>
+    </dialog>
+    <dialog id="details">
+      <div class="dialog-head">
+        <h2 id="details-title">Study details</h2>
+        <button data-close="details" aria-label="Close study details">×</button>
+      </div>
+      <div id="details-content"></div>
+    </dialog>
+  </body>
+</html>
