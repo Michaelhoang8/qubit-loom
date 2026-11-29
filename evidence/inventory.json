@@ -248,8 +248,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 7230,
-      "sha256": "d2b31a21c31abf7aee1fd898221c011615a06c1e83c888a5ce43ce3fd39db3ef"
+      "bytes": 7055,
+      "sha256": "08492b30adcc54f14c4a2c2d088f2dec721d232157036f541370e390a6f8b916"
     },
     {
       "file": "loom/__init__.py",
@@ -288,8 +288,8 @@
     },
     {
       "file": "run.py",
-      "bytes": 2067,
-      "sha256": "fb047bbf02560779f9a13f26a52833b982e6b9425ce8b640b6a718f956cb79da"
+      "bytes": 2062,
+      "sha256": "65cc91622e9806d583a4f12357c0f07d55f1a23afa84a8d2ff6a51d1366d1fa1"
     },
     {
       "file": "scripts/build_native.py",
@@ -313,8 +313,8 @@
     },
     {
       "file": "scripts/verify_browser.py",
-      "bytes": 4977,
-      "sha256": "3fd6e69181a5474bce675686b9cee36b0429f1dd6244d231367542dba09491b6"
+      "bytes": 5302,
+      "sha256": "d26e7ba56893ee3c61f5b9eac2e0d7ae05b3963801e0ebc8cf569f11bca0761c"
     },
     {
       "file": "scripts/verify_native.mjs",
@@ -343,8 +343,8 @@
     },
     {
       "file": "tests/test_server.py",
-      "bytes": 1752,
-      "sha256": "9e35b447f9984f3bf472619e054213da333ba25dd2c78087fc4aa7637958a571"
+      "bytes": 1751,
+      "sha256": "3785ebd02bd68637d4fbb038ffab00cce2b0d16eb50ea0d9961dcd11ceb71311"
     },
     {
       "file": "web/app.js",
@@ -373,8 +373,8 @@
     },
     {
       "file": "web/fonts/sources.json",
-      "bytes": 1254,
-      "sha256": "b0f722b74d3528b72630356bc68a1ae25dd339113229a2b6c211db3290d5007d"
+      "bytes": 1224,
+      "sha256": "a92fdf8b2909b0bde186f6ff1abc483bd58c41c26afc5bc86c85ac97972aa7d5"
     },
     {
       "file": "web/index.html",

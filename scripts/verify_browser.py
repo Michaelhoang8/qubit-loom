@@ -73,8 +73,14 @@ def main():
                 study["status"] == "complete" and len(study["report"]["state"]) == 256
             )
             page.get_by_role("button", name="New study", exact=True).click()
-            page.get_by_label("Workload", exact=True).select_option("ghz")
-            assert page.get_by_label("Layers", exact=True).is_disabled()
+            settings = page.locator("dialog#options")
+            settings.wait_for(state="visible")
+            # The wrapping label includes its select's option text; target the
+            # actual control within the opened settings dialog instead.
+            family = settings.locator("select#family")
+            family.select_option("ghz")
+            assert family.input_value() == "ghz"
+            assert settings.get_by_label("Layers", exact=True).is_disabled()
             page.get_by_role("button", name="Run study", exact=True).click()
             page.get_by_role("heading", name="GHZ preparation", exact=True).wait_for()
             page.get_by_role(
