@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "source_run": "https://github.com/Michaelhoang8/qubit-loom/actions/runs/46323234123",
+  "source_commit": "c49e190a22b11831fe2eee4fe55e25e7838c01b2",
+  "scope": "Actual automated hosted browser session, 4.28 seconds. Original WebM retained unchanged; MP4 transcodes codec/container only, with no retiming, compositing or invented interaction. Not a recording of human development.",
+  "source_viewport": [
+    1280,
+    900
+  ],
+  "recorded_frame_size": [
+    800,
+    562
+  ],
+  "files": [
+    {
+      "file": "docs/recordings/hosted-browser.webm",
+      "sha256": "145b665cc8f20541f167abb6fa9d72b2bafaa6866be8cf2e4f8e42ca59e9ccc1",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "vp8",
+            "width": 800,
+            "height": 562,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "4.280000",
+          "size": "304475"
+        }
+      }
+    },
+    {
+      "file": "docs/recordings/hosted-browser.mp4",
+      "sha256": "6e80956052e35e8954b6a4cc219089cd732fd54155925d3e40514a504b193801",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 800,
+            "height": 562,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "4.280000",
+          "size": "258124"
+        }
+      }
+    }
+  ],
+  "conversion": {
+    "program": "ffmpeg",
+    "version": "ffmpeg version 2024-01-04-git-33698ef891-full_build-www.gyan.dev Copyright (c) 2000-2024 the FFmpeg developers",
+    "binary_sha256": "b968debd17eeb1d19dd8e92a2a1ec3a1ac8380071b6f1419a8af1f901001a898",
+    "arguments": [
+      "-i",
+      "hosted-browser.webm",
+      "-c:v",
+      "libx264",
+      "-crf",
+      "20",
+      "-pix_fmt",
+      "yuv420p",
+      "-movflags",
+      "+faststart",
+      "-an",
+      "hosted-browser.mp4"
+    ]
+  }
+}

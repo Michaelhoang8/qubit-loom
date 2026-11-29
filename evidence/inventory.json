@@ -28,8 +28,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 8296,
-      "sha256": "e78547333a62be561678a2b8eae22bb3d60dbee660860b0d582ad682396bffa1"
+      "bytes": 8880,
+      "sha256": "4880d3dcf6792fe910c3238a2d5ffc7944f1f0cb3bec73d9912b557c82372cdd"
     },
     {
       "file": "app.js",
@@ -45,6 +45,11 @@
       "file": "cpp/loom.cpp",
       "bytes": 8584,
       "sha256": "e447dc01a5654eb19b256389b89107ac29cbda73e0f0e069531e127ab22767b5"
+    },
+    {
+      "file": "docs/CI.md",
+      "bytes": 2629,
+      "sha256": "3413a86f4e86ba1753ae4508eb74d64ab9f5812a9d5d6b699cc6cb6cfcb85635"
     },
     {
       "file": "docs/bloch.png",
@@ -70,6 +75,21 @@
       "file": "docs/job-source.json",
       "bytes": 1130,
       "sha256": "e527aa69ca61c4a6ec03373d7dafdef15578feb6e5ab93a450cfce53e1c7fb35"
+    },
+    {
+      "file": "docs/recordings/hosted-browser.mp4",
+      "bytes": 258124,
+      "sha256": "6e80956052e35e8954b6a4cc219089cd732fd54155925d3e40514a504b193801"
+    },
+    {
+      "file": "docs/recordings/hosted-browser.webm",
+      "bytes": 304475,
+      "sha256": "145b665cc8f20541f167abb6fa9d72b2bafaa6866be8cf2e4f8e42ca59e9ccc1"
+    },
+    {
+      "file": "docs/recordings/manifest.json",
+      "bytes": 1955,
+      "sha256": "3559be7857769c587dc6a0ab71bc721c4dfb68ffd4cc233bf9fd6dd6031d395c"
     },
     {
       "file": "docs/screenshots/circuit.jpg",
@@ -155,6 +175,41 @@
       "file": "evidence/browser-study.json",
       "bytes": 23064,
       "sha256": "237dffea0a8f0db935a9116c63eb533bfb8108309bf1d01c036761cdb0c9499c"
+    },
+    {
+      "file": "evidence/ci/mobile.png",
+      "bytes": 168854,
+      "sha256": "329cffdc32bb7223c9d6fd383c9f742e5eafa4c1ec2b9de90595e6c416a5354d"
+    },
+    {
+      "file": "evidence/ci/result.json",
+      "bytes": 287,
+      "sha256": "9bdfdc94133f829b8ec8ebd7982a5de5999d9f534f878032ecd8f2ab3f3f4cb0"
+    },
+    {
+      "file": "evidence/ci/run.json",
+      "bytes": 3753,
+      "sha256": "ffe7a7f378fad785fe25c2510421d69fb1c953c5c1519451af95a794d10a3f04"
+    },
+    {
+      "file": "evidence/ci/storage-check.json",
+      "bytes": 693,
+      "sha256": "d7b32a05ead374207a36713807f87b3877a18edf6acf2514cea3441bc5af39f3"
+    },
+    {
+      "file": "evidence/ci/study-oracle.json",
+      "bytes": 501,
+      "sha256": "706a671d414bcc7fba50cf76e3f317c6add43a88af59ffb62afdbe10a6e08d2e"
+    },
+    {
+      "file": "evidence/ci/study.json",
+      "bytes": 22895,
+      "sha256": "9762ef9aebdaea5b9bb404bbd692ac3d3942df3ddb6ea8aa194753c048607170"
+    },
+    {
+      "file": "evidence/ci/study.png",
+      "bytes": 242711,
+      "sha256": "43efd2397dcaf23764e584037fa7b9fbf2483b39a2208200b5442f3e8314940f"
     },
     {
       "file": "evidence/independent-review.json",

@@ -67,6 +67,8 @@ An OS file lock prevents two services from owning the same database. Completed, 
 
 The [actual browser session](evidence/browser-session.json) produced two retained native downloads: [entangled study proof](evidence/browser-oracle.json) and [16-qubit GHZ proof](evidence/browser-ghz-oracle.json). Together they reconcile 65,792 complex amplitudes and 54 measured trial samples; the amplitude CSV has 256 checked rows. A separate [read-only SQLite check](evidence/browser-storage-verification.json) verifies exact stored receipts and current source identities. [Capture hashes and dimensions](docs/screenshots/manifest.json) cover all eight running-app screenshots.
 
+Hosted [CI run 46323234123](https://github.com/Michaelhoang8/qubit-loom/actions/runs/46323234123) passed all four jobs at commit `c49e190a22b11831fe2eee4fe55e25e7838c01b2`, including the actual Ubuntu browser workflow. Its **4.28-second automated recording** is retained as [MP4](docs/recordings/hosted-browser.mp4) and [original WebM](docs/recordings/hosted-browser.webm). This records test-driven app interaction, not human development. [CI validation](docs/CI.md) links the exact results, original screenshots, downloaded study, independent numerical check, and recording hashes.
+
 ## Interface and role fit
 
 The dark violet workspace uses locally bundled **Oxanium and Hanken Grotesk**, with lime selection and a phase-colored complex-plane plot. Timing distributions, the exact circuit and source identities come from the running program. [Font sources and OFL licenses](web/fonts/sources.json) are retained locally.

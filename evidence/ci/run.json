@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "retrieved_at": "2026-11-29T23:28:13.242254+00:00",
+  "run": {
+    "conclusion": "success",
+    "createdAt": "2026-11-29T23:25:21Z",
+    "databaseId": 46323234123,
+    "headBranch": "main",
+    "headSha": "c49e190a22b11831fe2eee4fe55e25e7838c01b2",
+    "status": "completed",
+    "updatedAt": "2026-11-29T23:26:10Z",
+    "url": "https://github.com/Michaelhoang8/qubit-loom/actions/runs/46323234123"
+  },
+  "jobs": [
+    {
+      "databaseId": 141535975121,
+      "name": "browser",
+      "conclusion": "success",
+      "url": "https://github.com/Michaelhoang8/qubit-loom/actions/runs/46323234123/job/141535975121",
+      "startedAt": "2026-11-29T23:25:25Z",
+      "completedAt": "2026-11-29T23:26:09Z"
+    },
+    {
+      "databaseId": 141535975283,
+      "name": "verify (ubuntu-latest, 24)",
+      "conclusion": "success",
+      "url": "https://github.com/Michaelhoang8/qubit-loom/actions/runs/46323234123/job/141535975283",
+      "startedAt": "2026-11-29T23:25:24Z",
+      "completedAt": "2026-11-29T23:25:41Z"
+    },
+    {
+      "databaseId": 141535975335,
+      "name": "verify (windows-latest, 24)",
+      "conclusion": "success",
+      "url": "https://github.com/Michaelhoang8/qubit-loom/actions/runs/46323234123/job/141535975335",
+      "startedAt": "2026-11-29T23:25:24Z",
+      "completedAt": "2026-11-29T23:25:59Z"
+    },
+    {
+      "databaseId": 141535975337,
+      "name": "verify (ubuntu-latest, 22)",
+      "conclusion": "success",
+      "url": "https://github.com/Michaelhoang8/qubit-loom/actions/runs/46323234123/job/141535975337",
+      "startedAt": "2026-11-29T23:25:24Z",
+      "completedAt": "2026-11-29T23:25:38Z"
+    }
+  ],
+  "artifact": {
+    "id": 15334348141,
+    "name": "actual-browser-evidence",
+    "size_in_bytes": 998075,
+    "created_at": "2026-11-29T23:26:06Z",
+    "expires_at": "2027-02-27T23:25:22Z",
+    "digest": "sha256:868436508f60fed12eacd61c7eacbb72da9f00b9c34ad09077db6df11cb1ac1d"
+  },
+  "browser_checks": {
+    "checks": [
+      "actual native study",
+      "exact basis selection",
+      "fusion details",
+      "native JSON download",
+      "GHZ agreement",
+      "mobile no overflow"
+    ],
+    "page_errors": [],
+    "scope": "Actual automated hosted-CI browser run; not a recording of human development."
+  },
+  "download_command": "gh run download 46323234123 --repo Michaelhoang8/qubit-loom --name actual-browser-evidence --dir .runtime/ci-46323234123",
+  "downloaded_files": {
+    "b16db7e65c7d3fb185e311bd7e758616.webm": {
+      "bytes": 304475,
+      "sha256": "145b665cc8f20541f167abb6fa9d72b2bafaa6866be8cf2e4f8e42ca59e9ccc1"
+    },
+    "browser-run.webm": {
+      "bytes": 304475,
+      "sha256": "145b665cc8f20541f167abb6fa9d72b2bafaa6866be8cf2e4f8e42ca59e9ccc1"
+    },
+    "browser.sqlite3": {
+      "bytes": 36864,
+      "sha256": "163ba38eb076badbdd2eff6760862973aee3d3b306a103f1271397c3e78b1b18"
+    },
+    "browser.sqlite3.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "mobile.png": {
+      "bytes": 168854,
+      "sha256": "329cffdc32bb7223c9d6fd383c9f742e5eafa4c1ec2b9de90595e6c416a5354d"
+    },
+    "result.json": {
+      "bytes": 287,
+      "sha256": "9bdfdc94133f829b8ec8ebd7982a5de5999d9f534f878032ecd8f2ab3f3f4cb0"
+    },
+    "study.json": {
+      "bytes": 22895,
+      "sha256": "9762ef9aebdaea5b9bb404bbd692ac3d3942df3ddb6ea8aa194753c048607170"
+    },
+    "study.png": {
+      "bytes": 242711,
+      "sha256": "43efd2397dcaf23764e584037fa7b9fbf2483b39a2208200b5442f3e8314940f"
+    }
+  },
+  "scope": "Actual automated Ubuntu 24.04 hosted browser execution at the stated commit. Original download/recording bytes retained; no local Playwright run or human-development recording claim."
+}
