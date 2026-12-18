@@ -69,11 +69,9 @@ The [actual browser session](evidence/browser-session.json) produced two retaine
 
 Hosted [CI run 46323234123](https://github.com/Michaelhoang8/qubit-loom/actions/runs/46323234123) passed all four jobs at commit `c49e190a22b11831fe2eee4fe55e25e7838c01b2`, including the actual Ubuntu browser workflow. Its **4.28-second automated recording** is retained as [MP4](docs/recordings/hosted-browser.mp4) and [original WebM](docs/recordings/hosted-browser.webm). This records test-driven app interaction, not human development. [CI validation](docs/CI.md) links the exact results, original screenshots, downloaded study, independent numerical check, and recording hashes.
 
-## Interface and role fit
+## Interface
 
 The dark violet workspace uses locally bundled **Oxanium and Hanken Grotesk**, with lime selection and a phase-colored complex-plane plot. Timing distributions, the exact circuit and source identities come from the running program. [Font sources and OFL licenses](web/fonts/sources.json) are retained locally.
-
-The implementation maps to Xanadu's **Quantum Software Developer – Performance**, Toronto, posted 14 August 2026 and verified through the employer's careers page on 29 November 2026: C++/Python, runtime and resource measurement, numerical correctness, benchmarking and CI. [Job-source record](docs/job-source.json). This independent portfolio project does not imply employment, hardware access or equivalent professional experience.
 
 [Original circuit-laboratory model and export documentation](docs/circuit-laboratory.md) describes the retained JavaScript engine. Qubit 0 is the least significant bit. All gate angles are radians; rotations use exp(−i θ Pauli / 2). The native implementation uses the same convention and does not renormalize states to conceal drift.
 

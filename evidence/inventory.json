@@ -72,11 +72,6 @@
       "sha256": "7d44e21c07f288034b521edb642e70a4664d05b87b182d9d3604593e45ceee0b"
     },
     {
-      "file": "docs/job-source.json",
-      "bytes": 1130,
-      "sha256": "e527aa69ca61c4a6ec03373d7dafdef15578feb6e5ab93a450cfce53e1c7fb35"
-    },
-    {
       "file": "docs/recordings/hosted-browser.mp4",
       "bytes": 258124,
       "sha256": "6e80956052e35e8954b6a4cc219089cd732fd54155925d3e40514a504b193801"
