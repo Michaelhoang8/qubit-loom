@@ -1,4 +1,4 @@
-"""Hosted-CI browser check and genuine recording; root desktop QA uses CUA."""
+"""Hosted-CI browser check and genuine recording; desktop QA uses a browser."""
 
 import json
 import os
@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def main():
     if not os.environ.get("CI"):
         raise SystemExit(
-            "This script is reserved for hosted CI; desktop interaction uses CUA."
+            "This script is reserved for hosted CI; desktop interaction uses a browser."
         )
     from playwright.sync_api import sync_playwright
 

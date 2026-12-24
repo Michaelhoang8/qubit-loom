@@ -18,4 +18,4 @@ The recording is **4.28 seconds at 800 × 562**, automatically fitted by Playwri
 
 </details>
 
-The earlier browser run timed out on an exact implicit-label lookup for the workload select. The test now waits for the actual settings dialog, selects its identified control, asserts GHZ selection, and checks the disabled Layers field. The application and native engine were unchanged by that selector correction. Local interaction remains CUA-only; the retained recording came from hosted CI.
+The earlier browser run timed out on an exact implicit-label lookup for the workload select. The test now waits for the actual settings dialog, selects its identified control, asserts GHZ selection, and checks the disabled Layers field. The application and native engine were unchanged by that selector correction. Local interaction remains browser-only; the retained recording came from hosted CI.

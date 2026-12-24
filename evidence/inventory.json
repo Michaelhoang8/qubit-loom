@@ -48,8 +48,8 @@
     },
     {
       "file": "docs/CI.md",
-      "bytes": 2629,
-      "sha256": "3413a86f4e86ba1753ae4508eb74d64ab9f5812a9d5d6b699cc6cb6cfcb85635"
+      "bytes": 2633,
+      "sha256": "a307a8f3d8f86753f8e5fecebeba3e7ce31ff2c8ccc68771255681953da09e0f"
     },
     {
       "file": "docs/bloch.png",
@@ -158,8 +158,8 @@
     },
     {
       "file": "evidence/browser-session.json",
-      "bytes": 3111,
-      "sha256": "df84e19045411bef0b1aafd5c2ca1aad8a4bf66983c6b23b30daa7bf26aa7ab2"
+      "bytes": 3117,
+      "sha256": "c3986fe356c5ea7a2ae06fa6259f82ac1fdb82f8873ef02ec67f05ca494bf68f"
     },
     {
       "file": "evidence/browser-storage-verification.json",
@@ -363,8 +363,8 @@
     },
     {
       "file": "scripts/verify_browser.py",
-      "bytes": 5302,
-      "sha256": "d26e7ba56893ee3c61f5b9eac2e0d7ae05b3963801e0ebc8cf569f11bca0761c"
+      "bytes": 5309,
+      "sha256": "79050c1da88b3a24070430723b727e0d13b86bc5eae5e513de52a066fdba4ad9"
     },
     {
       "file": "scripts/verify_native.mjs",

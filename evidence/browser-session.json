@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "reviewed_at_utc": "2026-11-29T23:17:59.323173+00:00",
-  "method": "Root operated the actual local application through CUA. Original screenshots and native browser downloads retained. Final main screenshots/exports refreshed after clang-format/rebuild; legacy arithmetic remained unchanged.",
+  "method": "Root operated the actual local application through a browser. Original screenshots and native browser downloads retained. Final main screenshots/exports refreshed after clang-format/rebuild; legacy arithmetic remained unchanged.",
   "final_studies": [
     {
       "id": "0194c960-30cb-4c93-baad-332c6f54b1d5",
