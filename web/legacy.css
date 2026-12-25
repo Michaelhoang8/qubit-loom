@@ -1,39 +1,38 @@
 @font-face {
-  font-family: Oxanium;
-  src: url('/web/fonts/oxanium.ttf');
-  font-weight: 200 800;
+  font-family: "Sign";
+  src: url("/cups/page/Bungee.woff2") format("woff2");
   font-display: swap;
 }
 @font-face {
-  font-family: Hanken;
-  src: url('/web/fonts/hankengrotesk.ttf');
-  font-weight: 100 900;
+  font-family: "Text";
+  src: url("/cups/page/Cabin.woff2") format("woff2");
+  font-weight: 400 700;
   font-display: swap;
 }
 :root {
   font:
-    16px/1.55 Hanken,
+    18.5px/1.55 ui-monospace, Consolas, monospace,
     sans-serif;
-  color: #e8e5f2;
-  background: #11101a;
-  color-scheme: dark;
-  --line: #494052;
-  --muted: #b4a9c3;
-  --teal: #d8f693;
+  color: #17131a;
+  background: #ffffff;
+  color-scheme: light;
+  --line: #b9aebf;
+  --muted: #5a5060;
+  --teal: #17131a;
 }
 h1,
 h2,
 h3,
 header a {
-  font-family: Oxanium, sans-serif;
+  font-family: Text, sans-serif;
 }
 button,
 input,
 select,
 dialog {
-  color: #eee7f5 !important;
-  background: #211c2c !important;
-  border-color: #5b4c68 !important;
+  color: #17131a !important;
+  background: #ffffff !important;
+  border-color: #b9aebf !important;
 }
 section,
 aside,
@@ -45,27 +44,27 @@ details {
 }
 canvas,
 svg {
-  background: #191421 !important;
+  background: #ffffff !important;
 }
 .controls,
 .step,
 .bar,
 .metric {
-  background: #211b2c !important;
+  background: #ffffff !important;
 }
 p,
 small,
 .note {
-  color: #bdb1cc;
+  color: #5a5060;
 }
 table {
-  color: #d9cfe4;
+  color: #17131a;
 }
 header > a {
-  color: #eee7f5;
+  color: #17131a;
 }
 h2 {
-  color: #eee7f5;
+  color: #17131a;
   font-size: 20px;
 }
 button,
@@ -76,8 +75,8 @@ label,
 .circuit-actions button,
 .gate-builder button,
 .exports button {
-  font-family: Hanken, sans-serif;
-  font-size: 14px;
+  font-family: Text, sans-serif;
+  font-size: 16.8px;
 }
 label,
 .file,
@@ -97,61 +96,61 @@ summary,
 td,
 th,
 dialog p {
-  color: #c6bbd2;
-  font-size: 13px;
+  color: #5a5060;
+  font-size: 15.6px;
 }
 .outcome,
 .qubit-head {
-  color: #ded5e8;
-  font-size: 14px;
+  color: #17131a;
+  font-size: 16.8px;
 }
 .gate-builder {
-  background: #211b2c;
-  border-color: #494052;
+  background: #ffffff;
+  border-color: #b9aebf;
 }
 .circuit,
 .qubit,
 td,
 th {
-  border-color: #494052;
+  border-color: #b9aebf;
 }
 .circuit-scroll {
-  background-image: radial-gradient(#41354f 1px, transparent 1px);
+  background-image: radial-gradient(#f1ecf4 1px, transparent 1px);
 }
 #circuit-svg text {
-  fill: #ded5e8;
-  font-family: Oxanium, sans-serif;
+  fill: #17131a;
+  font-family: Text, sans-serif;
 }
 #circuit-svg line {
-  stroke: #857295;
+  stroke: #c9116a;
 }
 #circuit-svg rect {
-  fill: #282032;
-  stroke: #a38cbc;
+  fill: #f1ecf4;
+  stroke: #c9116a;
 }
 #circuit-svg rect.applied {
-  fill: #4b3c5c;
+  fill: #b9aebf;
 }
 #circuit-svg circle[r='4'] {
-  fill: #d8f693;
-  stroke: #d8f693;
+  fill: #17131a;
+  stroke: #17131a;
 }
 #circuit-svg circle[r='14'] {
-  fill: #3a2c4b;
-  stroke: #b1a1f4;
+  fill: #f1ecf4;
+  stroke: #c9116a;
 }
 .bloch-view text {
-  fill: #d8cde4;
+  fill: #17131a;
 }
 .bar > span {
-  background: #d8f693;
+  background: #17131a;
 }
 dialog::backdrop {
-  background: #090611bb;
+  background: #ffffffbb;
 }
 dialog summary {
-  font-family: Oxanium, sans-serif;
-  color: #eee7f5;
+  font-family: Text, sans-serif;
+  color: #17131a;
 }
 @media (max-width: 600px) {
   .outcome {
@@ -159,9 +158,13 @@ dialog summary {
   }
   .outcome .count {
     grid-column: 2/-1;
-    font-size: 12px;
+    font-size: 15px;
   }
   .model-label {
     display: none;
   }
 }
+
+html, body { background: #fff; font-family: Text, sans-serif; }
+h1, h2, h3, header a { font-family: Sign, sans-serif; font-weight: 400; }
+button, input, select { border: 2px solid #17131a !important; background: #fff !important; color: #17131a !important; }

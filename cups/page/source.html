@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find the duck</title>
+<style>
+@font-face{font-family:Lights;src:url(data:font/woff2;base64,@@LIGHTS@@) format("woff2")}
+@font-face{font-family:Sign;src:url(data:font/woff2;base64,@@SIGN@@) format("woff2")}
+@font-face{font-family:Text;src:url(data:font/woff2;base64,@@TEXT@@) format("woff2");font-weight:400 700}
+:root{--pink:#ff2e93;--deep:#c9116a;--ink:#17131a;--bulb:#ffd819;--paper:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--pink);color:var(--ink);font:500 1.15rem/1.4 Text,sans-serif}
+h1,h2{font-weight:400;margin:0;line-height:1;text-wrap:balance}
+h1{font-family:Lights,sans-serif;font-size:clamp(2.7rem,9.4vw,8.6rem);color:#fff;letter-spacing:.01em}
+h2{font-family:Sign,sans-serif;font-size:clamp(1.35rem,2.3vw,2rem)}
+p{margin:0;max-width:62ch}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:4px solid var(--ink);outline-offset:3px}
+.in{max-width:1400px;margin:auto;padding:0 clamp(14px,3.6vw,48px)}
+.awning{height:clamp(46px,6vw,84px);background:repeating-linear-gradient(90deg,var(--ink) 0 60px,#fff 60px 120px);--s:radial-gradient(circle at 30px 0,#000 30px,#0000 30.5px) 0 0/60px 100% repeat-x;-webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 30px) no-repeat,radial-gradient(circle at 30px 0,#000 29.5px,#0000 30px) 0 100%/60px 30px repeat-x;mask:linear-gradient(#000 0 0) top/100% calc(100% - 30px) no-repeat,radial-gradient(circle at 30px 0,#000 29.5px,#0000 30px) 0 100%/60px 30px repeat-x}
+header{padding-top:24px!important;padding-bottom:26px!important;display:grid;gap:14px}
+header p{font-size:1.36rem;color:var(--ink);font-weight:600}
+.booth{background:var(--ink);border-radius:18px;padding:20px;position:relative}
+.booth>div{background:#fff;border-radius:8px;padding:clamp(14px,2vw,28px);display:grid;gap:18px}
+.bulbs{position:absolute;inset:0;pointer-events:none;border-radius:18px;background:radial-gradient(circle,var(--bulb) 0 5px,#0000 5.6px) 0 0/28px 20px repeat-x,radial-gradient(circle,var(--bulb) 0 5px,#0000 5.6px) 0 100%/28px 20px repeat-x,radial-gradient(circle,var(--bulb) 0 5px,#0000 5.6px) 0 0/20px 28px repeat-y,radial-gradient(circle,var(--bulb) 0 5px,#0000 5.6px) 100% 0/20px 28px repeat-y}
+.top{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;justify-content:space-between}
+.pick{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pick b{margin-right:4px}
+.pick button{border:3px solid var(--ink);background:#fff;border-radius:999px;font:400 1.1rem Sign,sans-serif;padding:7px 17px}
+.pick button[aria-pressed=true]{background:var(--ink);color:#fff}
+#stage{display:block;width:100%;height:auto}
+#stage .cup{cursor:pointer}
+#stage .cup:focus-visible{outline:none}
+#stage .cup:focus-visible .can{stroke:var(--pink);stroke-width:5}
+#say{font:400 clamp(1.05rem,1.75vw,1.45rem)/1.3 Sign,sans-serif;min-height:2.7em;max-width:none}
+.do{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.do button{border:0;border-radius:12px;font:400 clamp(1.05rem,1.6vw,1.35rem) Sign,sans-serif;padding:15px 24px;background:var(--bulb)}
+.do .go{background:var(--pink);color:var(--ink)}
+.do .plain{background:#e9e5ec}
+.do button:disabled{opacity:.4;cursor:default}
+.two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:26px;margin-top:26px;align-items:stretch}
+.card{background:#fff;border-radius:18px;padding:clamp(18px,2.2vw,30px);display:grid;gap:14px;align-content:start}
+.card canvas{width:100%;height:250px;display:block}
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;font-weight:600}
+.key i{display:inline-block;width:18px;height:18px;border-radius:50%;margin-right:7px;vertical-align:-3px}
+.tally{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tally div{background:var(--bulb);border-radius:12px;padding:14px 16px;font-weight:650;line-height:1.25}
+.tally strong{display:block;font:400 2.3rem/1.1 Sign,sans-serif}
+.after{padding-top:34px;padding-bottom:56px;display:grid;grid-template-columns:1fr 1fr;gap:26px 54px;align-items:start;font-weight:600}
+.after>div{display:grid;gap:12px}
+summary{cursor:pointer;font-weight:700}
+.after ul{padding-left:21px;margin:9px 0 0;display:grid;gap:7px}
+a{color:var(--ink)}
+[hidden]{display:none!important}
+@media(max-width:900px){.two,.after{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="awning" aria-hidden="true"></div>
+<header class="in"><h1>Find the duck</h1><p>There’s a duck under one of these cups. You can lift them one at a time. Or you can hire the quantum machine, which peeks under all of them at once, but won’t tell you what it saw.</p></header>
+<main class="in">
+<section class="booth"><span class="bulbs" aria-hidden="true"></span><div>
+<div class="top"><div class="pick" id="sizes"><b>How many cups?</b></div><button class="pick" id="new" style="border:3px solid var(--ink);background:#fff;border-radius:999px;font:400 1.1rem Sign,sans-serif;padding:7px 17px">New round</button></div>
+<svg id="stage" role="group" aria-label="The cups"></svg>
+<p id="say" aria-live="polite"></p>
+<div class="do"><button class="go" id="peek">Let it peek</button><button id="lift">Lift the cup it picks</button><button class="plain" id="hundred">Play 100 rounds like this</button></div>
+</div></section>
+<div class="two"><section class="card"><h2>When should it stop?</h2><canvas id="wave" role="img"></canvas><div class="key"><span><i style="background:#ff2e93"></i>The machine, after that many peeks</span><span><i style="background:#17131a"></i>You, after lifting that many cups and guessing once more</span></div><p id="tip"></p></section>
+<section class="card"><h2>The scoreboard</h2><div class="tally"><div><strong id="a"></strong><span id="aa"></span></div><div><strong id="b"></strong><span id="bb"></span></div></div><p id="fair"></p><p><button id="qasm" class="pick" style="border:3px solid var(--ink);background:#fff;border-radius:999px;font:400 1rem Sign,sans-serif;padding:9px 17px">Save it for a real one</button></p><p id="real"></p></section></div>
+<section class="after"><div><h2>How it cheats</h2><p>Every cup gets a flag, and they all start the same height. A tall flag means that cup is likely to get lifted.</p><p>A peek does two things. First, the cup with the duck turns its flag upside down. That doesn’t help yet, because an upside-down flag is just as likely. Then every flag jumps across the average line. The ones that were up barely move. The one that was down shoots up.</p><p>Do it again and it grows some more. Do it too many times and it comes back down. That’s the strange part: looking more can make it worse.</p></div>
+<div><details open><summary>Good to know</summary><ul>
+<li>This is called Grover’s search, from 1996. It’s one of the best known things a quantum computer could do better.</li>
+<li>Your browser is pretending to be a quantum computer. To do that it has to keep track of every cup, so it isn’t actually faster.</li>
+<li>For a million cups, you’d lift about half a million. The machine needs about 785 peeks.</li>
+<li>The 4 and 8 cup games can be saved as a list of quantum gates that real machines can read. Real ones make mistakes, so they’d win less often than this.</li></ul></details></div></section>
+</main>
+<script>
+@@CODE@@
+</script>
+</html>

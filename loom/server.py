@@ -10,6 +10,11 @@ from urllib.parse import urlsplit
 
 from .engine import Engine, Conflict, ROOT
 
+CUPS = "/cups/"
+SAME_ORIGIN = "default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'"
+# The cup game is one closed file: its own script and fonts, and no way to talk to anything.
+ONE_FILE = "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; base-uri 'none'; frame-ancestors 'none'"
+
 
 class Handler(BaseHTTPRequestHandler):
     body_deadline_seconds = 5
@@ -33,7 +38,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("X-Content-Type-Options", "nosniff")
         self.send_header(
             "Content-Security-Policy",
-            "default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'",
+            ONE_FILE if urlsplit(self.path).path == CUPS else SAME_ORIGIN,
         )
         if download:
             self.send_header(
@@ -70,7 +75,13 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_header("Content-Length", "0")
                 self.end_headers()
                 return
-            fixed = {"/": ROOT / "web/index.html", "/legacy/": ROOT / "index.html"}
+            fixed = {
+                "/": ROOT / "web/index.html",
+                "/legacy/": ROOT / "index.html",
+                CUPS: ROOT / "cups/index.html",
+                "/cups/page/Bungee.woff2": ROOT / "cups/page/Bungee.woff2",
+                "/cups/page/Cabin.woff2": ROOT / "cups/page/Cabin.woff2",
+            }
             file = fixed.get(path)
             if path.startswith("/web/") and re.fullmatch(
                 r"/web/(?:fonts/)?[a-zA-Z0-9_.-]+", path

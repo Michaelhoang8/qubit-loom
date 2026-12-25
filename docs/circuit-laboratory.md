@@ -2,7 +2,6 @@
 
 A local quantum-circuit workbench with complex statevector simulation, gate-by-gate inspection, reduced density matrices, and reproducible measurement sampling.
 
-![Qubit Loom](workbench.png)
 
 ## Interface
 
@@ -10,7 +9,6 @@ Gate controls sit directly above the circuit. Gate ordering and model notes open
 
 Each reduced state includes an orthographic Bloch-sphere projection with three coordinate-plane rings and its actual Bloch vector. The numerical axes remain beside it; projected vector length is not the three-dimensional magnitude.
 
-![Complex-phase reduced state](bloch.png)
 
 ## Run
 

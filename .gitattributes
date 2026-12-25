@@ -1,4 +1,4 @@
 * text=auto eol=lf
-*.jpg binary
-*.ttf binary
-web/fonts/*OFL.txt -text -whitespace
+*.webp binary
+*.woff2 binary
+cups/page/*OFL.txt -text -whitespace

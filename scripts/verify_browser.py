@@ -53,26 +53,26 @@ def main():
             errors = []
             page.on("pageerror", lambda error: errors.append(str(error)))
             page.goto("http://127.0.0.1:8913/")
-            page.get_by_role("button", name="New study", exact=True).click()
-            page.get_by_role("button", name="Run study", exact=True).click()
+            page.get_by_role("button", name="New race", exact=True).click()
+            page.get_by_role("button", name="Go", exact=True).click()
             page.get_by_role(
-                "heading", name="Complex amplitudes", exact=True
+                "heading", name="Where it ended up", exact=True
             ).wait_for()
-            page.get_by_label("Basis index", exact=True).fill("255")
-            page.get_by_role("button", name="Select", exact=True).click()
+            page.get_by_label("Answer number", exact=True).fill("255")
+            page.get_by_role("button", name="Show", exact=True).click()
             assert "|11111111⟩" in page.locator("#amplitude").inner_text()
             page.screenshot(path=str(directory / "study.png"), full_page=True)
-            page.get_by_role("button", name="Circuit & fusion", exact=True).click()
-            assert "124 original gates" in page.locator("#details-content").inner_text()
-            page.get_by_role("button", name="Close study details", exact=True).click()
+            page.get_by_role("button", name="See the steps", exact=True).click()
+            assert "124 steps" in page.locator("#details-content").inner_text()
+            page.locator("#details").get_by_role("button", name="Close", exact=True).click()
             with page.expect_download() as download:
-                page.get_by_role("link", name="Download study", exact=True).click()
+                page.get_by_role("link", name="Download", exact=True).click()
             download.value.save_as(directory / "study.json")
             study = json.loads((directory / "study.json").read_text(encoding="utf-8"))
             assert (
                 study["status"] == "complete" and len(study["report"]["state"]) == 256
             )
-            page.get_by_role("button", name="New study", exact=True).click()
+            page.get_by_role("button", name="New race", exact=True).click()
             settings = page.locator("dialog#options")
             settings.wait_for(state="visible")
             # The wrapping label includes its select's option text; target the
@@ -80,25 +80,31 @@ def main():
             family = settings.locator("select#family")
             family.select_option("ghz")
             assert family.input_value() == "ghz"
-            assert settings.get_by_label("Layers", exact=True).is_disabled()
-            page.get_by_role("button", name="Run study", exact=True).click()
-            page.get_by_role("heading", name="GHZ preparation", exact=True).wait_for()
+            assert settings.get_by_label("Rounds", exact=True).is_disabled()
+            page.get_by_role("button", name="Go", exact=True).click()
+            page.get_by_role("heading", name="All or nothing", exact=True).wait_for()
             page.get_by_role(
-                "heading", name="Complex amplitudes", exact=True
+                "heading", name="Where it ended up", exact=True
             ).wait_for()
             assert (
-                page.get_by_label("Select basis 00000000", exact=True)
+                page.get_by_label("Answer 00000000", exact=True)
                 .inner_text()
                 .endswith("50%")
             )
             assert (
-                page.get_by_label("Select basis 11111111", exact=True)
+                page.get_by_label("Answer 11111111", exact=True)
                 .inner_text()
                 .endswith("50%")
             )
             page.set_viewport_size({"width": 390, "height": 844})
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
             page.screenshot(path=str(directory / "mobile.png"), full_page=True)
+            page.set_viewport_size({"width": 1280, "height": 900})
+            page.goto("http://127.0.0.1:8913/cups/")
+            page.get_by_role("button", name="Let it peek", exact=True).click()
+            page.get_by_role("button", name="Lift the cup it picks (100% chance)").click()
+            assert "Quack!" in page.locator("#say").inner_text()
+            page.screenshot(path=str(directory / "cups.png"), full_page=True)
             assert not errors, errors
             video = page.video
             context.close()
